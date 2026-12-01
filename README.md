@@ -12,52 +12,52 @@ Current-text snapshots of the Constitution of Alabama (2022 recompilation) and a
 | Folder | Law | Snapshot versions |
 | --- | --- | ---: |
 | `constitution/` | Constitution of Alabama (2022 recompilation) | 1 |
-| `title-13a/` | Code of Alabama 1975, Title 13A Criminal Code | 1 |
-| `title-10a/` | Code of Alabama 1975, Title 10A Alabama Business and Nonprofit Entities Code | 1 |
-| `title-35/` | Code of Alabama 1975, Title 35 Property | 1 |
-| `title-1/` | Code of Alabama 1975, Title 1 General Provisions | 1 |
-| `title-2/` | Code of Alabama 1975, Title 2 Agriculture | 1 |
-| `title-3/` | Code of Alabama 1975, Title 3 Animals | 1 |
-| `title-4/` | Code of Alabama 1975, Title 4 Aviation | 1 |
-| `title-5/` | Code of Alabama 1975, Title 5 Banks and Financial Institutions | 1 |
-| `title-6/` | Code of Alabama 1975, Title 6 Civil Practice | 1 |
-| `title-7/` | Code of Alabama 1975, Title 7 Commercial Code | 1 |
-| `title-8/` | Code of Alabama 1975, Title 8 Commercial Law and Consumer Protection | 1 |
-| `title-9/` | Code of Alabama 1975, Title 9 Conservation and Natural Resources | 1 |
-| `title-10/` | Code of Alabama 1975, Title 10 Corporations, Partnerships, and Associations | 1 |
-| `title-11/` | Code of Alabama 1975, Title 11 Counties and Municipal Corporations | 1 |
-| `title-12/` | Code of Alabama 1975, Title 12 Courts | 1 |
-| `title-14/` | Code of Alabama 1975, Title 14 Criminal Correctional and Detention Facilities | 1 |
-| `title-15/` | Code of Alabama 1975, Title 15 Criminal Procedure | 1 |
-| `title-16/` | Code of Alabama 1975, Title 16 Education | 1 |
-| `title-17/` | Code of Alabama 1975, Title 17 Elections | 1 |
-| `title-18/` | Code of Alabama 1975, Title 18 Eminent Domain | 1 |
-| `title-19/` | Code of Alabama 1975, Title 19 Fiduciaries and Trusts | 1 |
-| `title-20/` | Code of Alabama 1975, Title 20 Food, Drugs and Cosmetics | 1 |
-| `title-21/` | Code of Alabama 1975, Title 21 Handicapped Persons | 1 |
-| `title-22/` | Code of Alabama 1975, Title 22 Health, Mental Health, and Environmental Control | 1 |
-| `title-23/` | Code of Alabama 1975, Title 23 Highways, Roads, Bridges and Ferries | 1 |
-| `title-24/` | Code of Alabama 1975, Title 24 Housing | 1 |
-| `title-25/` | Code of Alabama 1975, Title 25 Industrial Relations and Labor | 1 |
-| `title-26/` | Code of Alabama 1975, Title 26 Infants and Incompetents | 1 |
-| `title-27/` | Code of Alabama 1975, Title 27 Insurance | 1 |
-| `title-28/` | Code of Alabama 1975, Title 28 Intoxicating Liquor, Malt Beverages and Wine | 1 |
-| `title-29/` | Code of Alabama 1975, Title 29 Legislature | 1 |
-| `title-30/` | Code of Alabama 1975, Title 30 Marital and Domestic Relations | 1 |
-| `title-31/` | Code of Alabama 1975, Title 31 Military Affairs and Civil Defense | 1 |
-| `title-32/` | Code of Alabama 1975, Title 32 Motor Vehicles and Traffic | 1 |
-| `title-33/` | Code of Alabama 1975, Title 33 Navigation and Watercourses | 1 |
-| `title-34/` | Code of Alabama 1975, Title 34 Professions and Businesses | 1 |
-| `title-36/` | Code of Alabama 1975, Title 36 Public Officers and Employees | 1 |
-| `title-37/` | Code of Alabama 1975, Title 37 Public Utilities and Public Transportation | 1 |
-| `title-38/` | Code of Alabama 1975, Title 38 Public Welfare | 1 |
-| `title-39/` | Code of Alabama 1975, Title 39 Public Works | 1 |
-| `title-40/` | Code of Alabama 1975, Title 40 Revenue and Taxation | 1 |
-| `title-41/` | Code of Alabama 1975, Title 41 State Government | 1 |
-| `title-42/` | Code of Alabama 1975, Title 42 United States | 1 |
-| `title-43/` | Code of Alabama 1975, Title 43 Wills and Decedents’ Estates | 1 |
-| `title-44/` | Code of Alabama 1975, Title 44 Youth Services | 1 |
-| `title-45/` | Code of Alabama 1975, Title 45 Local Laws | 1 |
+| `code/title-13a/` | Code of Alabama 1975, Title 13A Criminal Code | 1 |
+| `code/title-10a/` | Code of Alabama 1975, Title 10A Alabama Business and Nonprofit Entities Code | 1 |
+| `code/title-35/` | Code of Alabama 1975, Title 35 Property | 1 |
+| `code/title-1/` | Code of Alabama 1975, Title 1 General Provisions | 1 |
+| `code/title-2/` | Code of Alabama 1975, Title 2 Agriculture | 1 |
+| `code/title-3/` | Code of Alabama 1975, Title 3 Animals | 1 |
+| `code/title-4/` | Code of Alabama 1975, Title 4 Aviation | 1 |
+| `code/title-5/` | Code of Alabama 1975, Title 5 Banks and Financial Institutions | 1 |
+| `code/title-6/` | Code of Alabama 1975, Title 6 Civil Practice | 1 |
+| `code/title-7/` | Code of Alabama 1975, Title 7 Commercial Code | 1 |
+| `code/title-8/` | Code of Alabama 1975, Title 8 Commercial Law and Consumer Protection | 1 |
+| `code/title-9/` | Code of Alabama 1975, Title 9 Conservation and Natural Resources | 1 |
+| `code/title-10/` | Code of Alabama 1975, Title 10 Corporations, Partnerships, and Associations | 1 |
+| `code/title-11/` | Code of Alabama 1975, Title 11 Counties and Municipal Corporations | 1 |
+| `code/title-12/` | Code of Alabama 1975, Title 12 Courts | 1 |
+| `code/title-14/` | Code of Alabama 1975, Title 14 Criminal Correctional and Detention Facilities | 1 |
+| `code/title-15/` | Code of Alabama 1975, Title 15 Criminal Procedure | 1 |
+| `code/title-16/` | Code of Alabama 1975, Title 16 Education | 1 |
+| `code/title-17/` | Code of Alabama 1975, Title 17 Elections | 1 |
+| `code/title-18/` | Code of Alabama 1975, Title 18 Eminent Domain | 1 |
+| `code/title-19/` | Code of Alabama 1975, Title 19 Fiduciaries and Trusts | 1 |
+| `code/title-20/` | Code of Alabama 1975, Title 20 Food, Drugs and Cosmetics | 1 |
+| `code/title-21/` | Code of Alabama 1975, Title 21 Handicapped Persons | 1 |
+| `code/title-22/` | Code of Alabama 1975, Title 22 Health, Mental Health, and Environmental Control | 1 |
+| `code/title-23/` | Code of Alabama 1975, Title 23 Highways, Roads, Bridges and Ferries | 1 |
+| `code/title-24/` | Code of Alabama 1975, Title 24 Housing | 1 |
+| `code/title-25/` | Code of Alabama 1975, Title 25 Industrial Relations and Labor | 1 |
+| `code/title-26/` | Code of Alabama 1975, Title 26 Infants and Incompetents | 1 |
+| `code/title-27/` | Code of Alabama 1975, Title 27 Insurance | 1 |
+| `code/title-28/` | Code of Alabama 1975, Title 28 Intoxicating Liquor, Malt Beverages and Wine | 1 |
+| `code/title-29/` | Code of Alabama 1975, Title 29 Legislature | 1 |
+| `code/title-30/` | Code of Alabama 1975, Title 30 Marital and Domestic Relations | 1 |
+| `code/title-31/` | Code of Alabama 1975, Title 31 Military Affairs and Civil Defense | 1 |
+| `code/title-32/` | Code of Alabama 1975, Title 32 Motor Vehicles and Traffic | 1 |
+| `code/title-33/` | Code of Alabama 1975, Title 33 Navigation and Watercourses | 1 |
+| `code/title-34/` | Code of Alabama 1975, Title 34 Professions and Businesses | 1 |
+| `code/title-36/` | Code of Alabama 1975, Title 36 Public Officers and Employees | 1 |
+| `code/title-37/` | Code of Alabama 1975, Title 37 Public Utilities and Public Transportation | 1 |
+| `code/title-38/` | Code of Alabama 1975, Title 38 Public Welfare | 1 |
+| `code/title-39/` | Code of Alabama 1975, Title 39 Public Works | 1 |
+| `code/title-40/` | Code of Alabama 1975, Title 40 Revenue and Taxation | 1 |
+| `code/title-41/` | Code of Alabama 1975, Title 41 State Government | 1 |
+| `code/title-42/` | Code of Alabama 1975, Title 42 United States | 1 |
+| `code/title-43/` | Code of Alabama 1975, Title 43 Wills and Decedents’ Estates | 1 |
+| `code/title-44/` | Code of Alabama 1975, Title 44 Youth Services | 1 |
+| `code/title-45/` | Code of Alabama 1975, Title 45 Local Laws | 1 |
 
 The record has 47 act folders and 49,638 section files. Fourteen labelled correction commits restored 40 omitted current sections. Twenty-six further section files have labelled wording corrections; earlier commits remain in history.
 

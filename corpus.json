@@ -1,15 +1,18 @@
 {
   "corpus": "us/alabama/acts",
-  "path": "united-states/alabama",
-  "name": "Code and Constitution of Alabama",
+  "path": "united-states/alabama/acts",
+  "name": "Alabama law: the constitution, the code, session laws, the administrative code, the register and court rules",
   "language": "en",
   "history": "current-only",
   "scope": "all-acts",
-  "acts": 47,
-  "history_from": "2026-10-30",
-  "record_to": "2026-11-03",
-  "checked_on": "2026-11-11",
+  "history_from": "1914-05-08",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
   "future_branch": "future",
   "publisher": "Alabama Legislature",
-  "record_note": "47 act folders; 40 earlier omitted sections restored and 26 section wording corrections staged. Table and date-bearing discrepancies remain; complete source-text coverage is not claimed."
+  "record_note": "47 act folders; 40 earlier omitted sections restored and 26 section wording corrections staged. Table and date-bearing discrepancies remain; complete source-text coverage is not claimed. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
+  "label": "Alabama law",
+  "code": "US-AL",
+  "coverage": "20,883 dated versions of 70,519 files from 1914-05-08 to 2026-11-30: constitution 1,168 files; code 48,565 files; session laws 15,374 files, 1914-2026; administrative code 2,174 files; register 2,502 files, 2023-2026; court rules 736 files",
+  "in_force_trailer": "In-force"
 }
